@@ -60,3 +60,4 @@ date,dow,sp500,us10y_yield_pct,wti_crude,news
 2026-12-09,50738.8,7257.08,5.004,82.3,"Per ""Oil: Brent falls below $90 as oversupply fears overshadow tanker attacks"" (Protothema.gr) -- wti_crude moved +1.43% to 82.30."
 2026-12-10,50735.17,7258.07,4.937,82.14,
 2026-12-11,49148.59,7046.57,4.929,77.3,
+2026-12-12,48993.88,7066.17,4.883,77.2,"Per ""Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump's Council Hails ‘Fantastic’ November Inflation…"" (Biztoc.com) -- dow moved -0.31% to 48,993.88; ""US Stock Futures Fall as AI Financing Concerns Deepen, Treasury Yields Decline and Oil Prices Slide: Dow Jones, S&P, Nasdaq, Wall Street"" (Biztoc.com) -- wti_crude moved -0.13% to 77.20."
