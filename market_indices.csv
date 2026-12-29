@@ -71,3 +71,4 @@ date,dow,sp500,us10y_yield_pct,wti_crude,news
 2026-12-24,50106.46,7378.44,5.028,81.3,
 2026-12-25,50539.15,7430.93,5.028,80.93,"Per ""Global Market Today: Asian stocks gain on tech rebound, trade truce"" (Economictimes.com) -- sp500 moved +0.71% to 7,430.93."
 2026-12-26,50539.15,7430.93,5.028,80.93,
+2026-12-29,50481.92,7418.97,5.036,80.74,"Per ""Oil falls as US push for direct talks with Iran reduces West Asia tensions"" (Business Standard) -- wti_crude moved -0.23% to 80.74."
